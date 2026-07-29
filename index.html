@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aastha — Clinical Psychologist, M.Sc.</title>
+<meta name="description" content="Aastha is a clinical psychologist offering individual, couples, and student therapy sessions online and in person.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=Karla:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- grain overlay -->
+<svg class="grain" xmlns="http://www.w3.org/2000/svg">
+  <filter id="grainy">
+    <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"></feTurbulence>
+    <feColorMatrix type="saturate" values="0"></feColorMatrix>
+    <feComponentTransfer><feFuncA type="linear" slope="0.05"></feFuncA></feComponentTransfer>
+    <feComposite operator="over" in2="SourceGraphic"></feComposite>
+  </filter>
+  <rect width="100%" height="100%" filter="url(#grainy)"></rect>
+</svg>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <a href="#top" class="nav__logo">Aastha<span class="dot">.</span></a>
+  <nav class="nav__links" id="navLinks">
+    <a href="#about" data-nav>About</a>
+    <a href="#approach" data-nav>Approach</a>
+    <a href="#services" data-nav>Services</a>
+    <a href="#checkin" data-nav>Check In</a>
+    <a href="#words" data-nav>Words</a>
+    <a href="#faq" data-nav>FAQ</a>
+  </nav>
+  <a href="#book" class="btn btn--small nav__cta">Book a session</a>
+  <button class="nav__burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- ================= HERO / CORKBOARD ================= -->
+<section class="hero" id="top">
+  <div class="hero__board" aria-hidden="false">
+
+    <div class="hero__intro">
+      <p class="eyebrow">M.Sc. Clinical Psychology</p>
+      <h1 class="hero__title">a softer place<br> to think out loud.</h1>
+      <p class="hero__sub">I'm Aastha — I hold space for anxious minds, tender hearts, and the messy in-between. Sessions online &amp; in Delhi NCR.</p>
+      <div class="hero__actions">
+        <a href="#book" class="btn">Book a session</a>
+        <a href="#approach" class="btn btn--ghost">How I work ↓</a>
+      </div>
+      <div class="hero__badges">
+        <span class="badge">🌿 Trauma-informed</span>
+        <span class="badge">💬 CBT &amp; ACT</span>
+        <span class="badge">🕊️ LGBTQ+ affirming</span>
+      </div>
+    </div>
+
+    <!-- scattered pinned items -->
+    <figure class="pin pin--photo" style="--r:-6deg">
+      <div class="pin__tape" style="--tr:14deg"></div>
+      <div class="pin__photo-inner">
+        <div class="pin__photo-placeholder">Aastha</div>
+      </div>
+      <figcaption>hi, I'm Aastha 🤍</figcaption>
+    </figure>
+
+    <blockquote class="pin pin--note" style="--r:5deg">
+      <div class="pin__tape" style="--tr:-10deg"></div>
+      <p>"you don't have to have it figured out to start."</p>
+    </blockquote>
+
+    <div class="pin pin--card" style="--r:-3deg">
+      <div class="pin__tape" style="--tr:8deg"></div>
+      <p class="pin__label">on my desk</p>
+      <p class="pin__big">50 min</p>
+      <p class="pin__small">a full session, held gently</p>
+    </div>
+
+    <div class="pin pin--leaf" style="--r:12deg" aria-hidden="true">🍃</div>
+    <div class="pin pin--flower" style="--r:-14deg" aria-hidden="true">🌸</div>
+
+    <div class="pin pin--sticker" style="--r:8deg">
+      <div class="pin__tape" style="--tr:-6deg"></div>
+      <p>reg. no. CP-4471</p>
+    </div>
+  </div>
+
+  <div class="hero__scroll-cue">
+    <span></span>
+    scroll to keep going
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="section about" id="about">
+  <div class="torn torn--top"></div>
+  <div class="wrap about__grid">
+    <div class="about__frame">
+      <div class="about__frame-inner">a little about me</div>
+      <span class="washi washi--1"></span>
+    </div>
+    <div class="about__copy">
+      <p class="eyebrow">about</p>
+      <h2>Trained in the science.<br>Grounded in the human.</h2>
+      <p class="lead">I completed my M.Sc. in Clinical Psychology and have spent the years since sitting with people through anxiety, grief, burnout, identity, and the quiet ache of just not feeling okay. My approach blends evidence-based frameworks — CBT, ACT, mindfulness-based work — with a whole lot of patience and zero judgement.</p>
+      <ul class="about__list">
+        <li><strong>M.Sc.</strong> Clinical Psychology</li>
+        <li><strong>Cert.</strong> Trauma-Informed Care</li>
+        <li><strong>Cert.</strong> Mindfulness-Based Cognitive Therapy</li>
+        <li><strong>4+ yrs</strong> clinical practice experience</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= APPROACH — corkboard row ================= -->
+<section class="section approach" id="approach">
+  <div class="wrap">
+    <p class="eyebrow eyebrow--center">approach</p>
+    <h2 class="center">how a session with me feels</h2>
+    <p class="lead center">Three ideas I return to, pinned up where I can see them too.</p>
+
+    <div class="notes-row">
+      <div class="note note--rose" style="--r:-4deg">
+        <span class="note__pin"></span>
+        <h3>No fixing, no rushing</h3>
+        <p>We go at the pace your nervous system can actually handle. Healing isn't a deadline.</p>
+      </div>
+      <div class="note note--sage" style="--r:3deg">
+        <span class="note__pin"></span>
+        <h3>Rooted in evidence</h3>
+        <p>CBT, ACT and mindfulness-based tools — practical, research-backed, gently applied.</p>
+      </div>
+      <div class="note note--sand" style="--r:-2deg">
+        <span class="note__pin"></span>
+        <h3>A judgement-free room</h3>
+        <p>Whatever you bring — the "too much," the "not enough" — it's welcome here.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="section services" id="services">
+  <div class="torn torn--top torn--flip"></div>
+  <div class="wrap">
+    <p class="eyebrow eyebrow--center">services</p>
+    <h2 class="center">ways we could work together</h2>
+
+    <div class="cards" id="cardsGrid">
+      <article class="card">
+        <span class="card__tape" style="--tr:-6deg"></span>
+        <p class="card__emoji">🧠</p>
+        <h3>Individual Therapy</h3>
+        <p>One-on-one sessions for anxiety, low mood, stress, identity &amp; life transitions.</p>
+        <p class="card__meta">50 min · online or in-person</p>
+      </article>
+      <article class="card">
+        <span class="card__tape" style="--tr:8deg"></span>
+        <p class="card__emoji">💞</p>
+        <h3>Couples Sessions</h3>
+        <p>A neutral, warm space to untangle patterns and reconnect with each other.</p>
+        <p class="card__meta">60 min · online or in-person</p>
+      </article>
+      <article class="card">
+        <span class="card__tape" style="--tr:-4deg"></span>
+        <p class="card__emoji">🎓</p>
+        <h3>Student Counselling</h3>
+        <p>Exam stress, burnout, homesickness, figuring-life-out — student-friendly rates.</p>
+        <p class="card__meta">45 min · online</p>
+      </article>
+      <article class="card">
+        <span class="card__tape" style="--tr:6deg"></span>
+        <p class="card__emoji">📓</p>
+        <h3>Single Reflection Session</h3>
+        <p>A one-off check-in when you need to think out loud with someone who listens.</p>
+        <p class="card__meta">30 min · online</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MOOD CHECK-IN WIDGET ================= -->
+<section class="section checkin" id="checkin">
+  <div class="wrap checkin__wrap">
+    <p class="eyebrow eyebrow--center">a little tool</p>
+    <h2 class="center">how are you, right now?</h2>
+    <p class="lead center">Pick what feels closest — I'll leave you with something small to try. This isn't therapy, just a tiny pause.</p>
+
+    <div class="mood" id="moodWidget">
+      <div class="mood__options" role="group" aria-label="How are you feeling?">
+        <button class="mood__btn" data-mood="anxious" data-color="rose">
+          <span class="mood__emoji">😟</span> Anxious
+        </button>
+        <button class="mood__btn" data-mood="low" data-color="plum">
+          <span class="mood__emoji">😔</span> Low
+        </button>
+        <button class="mood__btn" data-mood="overwhelmed" data-color="sand">
+          <span class="mood__emoji">🥴</span> Overwhelmed
+        </button>
+        <button class="mood__btn" data-mood="okay" data-color="sage">
+          <span class="mood__emoji">🙂</span> Okay-ish
+        </button>
+        <button class="mood__btn" data-mood="calm" data-color="sage-deep">
+          <span class="mood__emoji">😌</span> Calm
+        </button>
+      </div>
+
+      <div class="mood__result" id="moodResult" aria-live="polite">
+        <p class="mood__placeholder">Your grounding note will appear here 🤍</p>
+      </div>
+    </div>
+
+    <p class="checkin__disclaimer">This tool offers general self-care suggestions and isn't a substitute for professional care. If you're in crisis, please see the note in the footer.</p>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIALS (draggable sticky strip) ================= -->
+<section class="section words" id="words">
+  <div class="torn torn--top"></div>
+  <div class="wrap">
+    <p class="eyebrow eyebrow--center">words</p>
+    <h2 class="center">what clients have shared</h2>
+    <p class="lead center">Shared with permission, lightly edited for privacy. Drag to browse →</p>
+  </div>
+
+  <div class="strip" id="strip">
+    <div class="strip__track" id="stripTrack">
+      <div class="sticky sticky--rose">"For the first time therapy didn't feel clinical. It felt like talking to someone who actually got it."</div>
+      <div class="sticky sticky--sand">"She never rushed me. Three years of pushing things down, gently unpacked."</div>
+      <div class="sticky sticky--sage">"The tools she gave me for exam anxiety, I still use before every interview."</div>
+      <div class="sticky sticky--rose">"Couples therapy with Aastha saved us months of talking past each other."</div>
+      <div class="sticky sticky--sand">"Non-judgemental isn't just a word she uses — I actually felt it, every session."</div>
+      <div class="sticky sticky--sage">"My anxiety has a name and a shape now, instead of just being everywhere."</div>
+    </div>
+  </div>
+  <div class="strip__controls">
+    <button id="stripPrev" aria-label="Previous">←</button>
+    <button id="stripNext" aria-label="Next">→</button>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section faq" id="faq">
+  <div class="wrap wrap--narrow">
+    <p class="eyebrow eyebrow--center">faq</p>
+    <h2 class="center">good to know</h2>
+
+    <div class="accordion">
+      <details class="accordion__item" open>
+        <summary>Is everything I share confidential?</summary>
+        <p>Yes — confidentiality is central to therapy and outlined clearly in our first session, along with its few legal limits (like risk of harm).</p>
+      </details>
+      <details class="accordion__item">
+        <summary>Do you offer online sessions?</summary>
+        <p>Yes, all services are available online via video call, alongside in-person sessions in Delhi NCR.</p>
+      </details>
+      <details class="accordion__item">
+        <summary>How do I know if therapy is "for me"?</summary>
+        <p>If you're curious enough to be reading this FAQ, that's usually enough of a reason to book a first session and see how it feels — no long-term commitment required.</p>
+      </details>
+      <details class="accordion__item">
+        <summary>What are your fees?</summary>
+        <p>Fees vary by session type and are shared transparently before booking, with reduced-rate slots for students. Reach out for the current rate card.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BOOK / CONTACT ================= -->
+<section class="section book" id="book">
+  <div class="torn torn--top torn--flip"></div>
+  <div class="wrap wrap--narrow">
+    <p class="eyebrow eyebrow--center">let's talk</p>
+    <h2 class="center">book your first session</h2>
+    <p class="lead center">Fill this in and I'll personally get back to you within 1–2 working days.</p>
+
+    <form class="form" id="bookingForm" novalidate>
+      <div class="form__row">
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name" placeholder="What should I call you?">
+        <span class="form__error" data-error-for="name"></span>
+      </div>
+
+      <div class="form__row">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com">
+        <span class="form__error" data-error-for="email"></span>
+      </div>
+
+      <div class="form__row">
+        <label for="service">What brings you here?</label>
+        <select id="service" name="service">
+          <option value="">Choose one…</option>
+          <option value="individual">Individual Therapy</option>
+          <option value="couples">Couples Sessions</option>
+          <option value="student">Student Counselling</option>
+          <option value="reflection">Single Reflection Session</option>
+          <option value="unsure">Not sure yet</option>
+        </select>
+        <span class="form__error" data-error-for="service"></span>
+      </div>
+
+      <div class="form__row">
+        <label for="message">Anything you'd like me to know? (optional)</label>
+        <textarea id="message" name="message" rows="4" placeholder="As much or as little as you'd like to share…"></textarea>
+      </div>
+
+      <button type="submit" class="btn btn--wide">Send &amp; request a slot</button>
+      <p class="form__status" id="formStatus" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div>
+      <p class="footer__logo">Aastha<span class="dot">.</span></p>
+      <p>M.Sc. Clinical Psychology<br>Individual · Couples · Student Therapy</p>
+    </div>
+    <div>
+      <p class="footer__heading">Find me</p>
+      <p>hello@aasthatherapy.com<br>@aastha.therapy</p>
+    </div>
+    <div>
+      <p class="footer__heading">In case you need it now</p>
+      <p>If you're in immediate distress or crisis, please contact a local emergency service or a crisis helpline in your country right away — this website is not a substitute for emergency care.</p>
+    </div>
+  </div>
+  <p class="footer__bottom">© <span id="year"></span> Aastha. Made with care, one sticky note at a time.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
